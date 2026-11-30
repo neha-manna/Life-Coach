@@ -5,3 +5,8 @@ Neha-personal coaching video content. Each topic folder holds the final delivera
 
 - **Questioning/** — coaching talk on effective questioning technique.
 - **GROW/** — the GROW coaching model (Goal, Reality, Options, Will).
+- **Coaching-Interventions/** — choosing a coaching intervention deliberately (Heron's six categories, CBT, solution-focused).
+- **Coaching-Models/** — why coaching models are training wheels, not the bike.
+- **Neurolinguistic-Programming/** — NLP's real value to a coach: spotting the filter, not fixing the person.
+- **OSCAR/** — the GROW evolution that asks what each choice costs you.
+- **Thinking-Environment/** — Nancy Kline's case that attention itself is the intervention.
