@@ -14,3 +14,4 @@ Neha-personal coaching video content. Each topic folder holds the final delivera
 - **Leadership/** — the gap between managing well and actually leading. Includes a Sarah-storyline companion take with pauses placed at topic breaks rather than per sentence.
 - **Transformational-Leadership/** — Bass's four dimensions, and why inspiration without implementation isn't enough.
 - **Type-A-Type-B-Personality/** — why "which type am I" is the wrong question; which behaviours help in this situation is the right one.
+- **Coaching-Culture-Benefits/** — the shift from telling to asking, and the five steps that build it daily rather than through a poster or a course.
