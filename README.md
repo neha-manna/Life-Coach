@@ -11,3 +11,4 @@ Neha-personal coaching video content. Each topic folder holds the final delivera
 - **OSCAR/** — the GROW evolution that asks what each choice costs you.
 - **Thinking-Environment/** — Nancy Kline's case that attention itself is the intervention.
 - **Organisational-Culture/** — why strategy stalls against "how things actually get done here": the case for understanding organisational culture.
+- **Leadership/** — the gap between managing well and actually leading.
