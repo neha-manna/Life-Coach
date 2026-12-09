@@ -13,3 +13,4 @@ Neha-personal coaching video content. Each topic folder holds the final delivera
 - **Organisational-Culture/** — why strategy stalls against "how things actually get done here": the case for understanding organisational culture.
 - **Leadership/** — the gap between managing well and actually leading. Includes a Sarah-storyline companion take with pauses placed at topic breaks rather than per sentence.
 - **Transformational-Leadership/** — Bass's four dimensions, and why inspiration without implementation isn't enough.
+- **Type-A-Type-B-Personality/** — why "which type am I" is the wrong question; which behaviours help in this situation is the right one.
