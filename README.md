@@ -10,3 +10,4 @@ Neha-personal coaching video content. Each topic folder holds the final delivera
 - **Neurolinguistic-Programming/** — NLP's real value to a coach: spotting the filter, not fixing the person.
 - **OSCAR/** — the GROW evolution that asks what each choice costs you.
 - **Thinking-Environment/** — Nancy Kline's case that attention itself is the intervention.
+- **Organisational-Culture/** — why strategy stalls against "how things actually get done here": the case for understanding organisational culture.
