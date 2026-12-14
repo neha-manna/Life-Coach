@@ -18,3 +18,4 @@ Neha-personal coaching video content. Each topic folder holds the final delivera
 - **Self-awareness/** — Peters' chimp/human/computer model and Goleman's five EQ pillars; why coaches need this before they can expect it of a coachee.
 - **Johari-Window/** — Luft and Ingham's four windows, and which one to actually work on next.
 - **Directive-vs-Nondirective-Coaching/** — the push-pull continuum, and why most coaches move along it within a single session rather than picking a side.
+- **Gestalt-Psychology/** — the whole as more than the sum of its parts, from Wertheimer's train illusion to closure emerging unprogrammed in modern vision models.
