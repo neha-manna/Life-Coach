@@ -15,3 +15,5 @@ Neha-personal coaching video content. Each topic folder holds the final delivera
 - **Transformational-Leadership/** — Bass's four dimensions, and why inspiration without implementation isn't enough.
 - **Type-A-Type-B-Personality/** — why "which type am I" is the wrong question; which behaviours help in this situation is the right one.
 - **Coaching-Culture-Benefits/** — the shift from telling to asking, and the five steps that build it daily rather than through a poster or a course.
+- **Self-awareness/** — Peters' chimp/human/computer model and Goleman's five EQ pillars; why coaches need this before they can expect it of a coachee.
+- **Johari-Window/** — Luft and Ingham's four windows, and which one to actually work on next.
